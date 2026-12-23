@@ -1,5 +1,6 @@
-Administrateur Systèmes & Réseaux — BTS SIO SISR
-🎯 Recherche alternance Admin Sys & Réseaux — septembre 2026 (Bachelor SecOps, IPSSI Lille)
+Technicien informatique junior, Systèmes & Réseaux · BTS SIO SISR
+
+🎯 Disponible immédiatement : CDI, CDD ou alternance (Maubeuge, Valenciennes, Lille)
 
 🔧 Active Directory · GPO · MFA · Zabbix · NAS Synology · MDT · VMware
 
